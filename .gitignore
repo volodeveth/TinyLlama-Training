@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+models/
+data/hf_dataset/
+*.safetensors
+*.bin
+*.pt
+.cache/

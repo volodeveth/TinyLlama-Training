@@ -1,0 +1,19 @@
+Python is a high-level, general-purpose programming language. Its design philosophy emphasizes code readability with the use of significant indentation. Python is dynamically typed and garbage-collected. It supports multiple programming paradigms, including structured, object-oriented and functional programming.
+
+Python was conceived in the late 1980s by Guido van Rossum at Centrum Wiskunde & Informatica (CWI) in the Netherlands as a successor to the ABC programming language, which was inspired by SETL, capable of exception handling and interfacing with the Amoeba operating system. Its implementation began in December 1989. Van Rossum shouldered sole responsibility for the project, as the lead developer, until 12 July 2018, when he announced his permanent vacation from the role of Python's chief architect.
+
+Python consistently ranks as one of the most popular programming languages. It is used in web development, data science, artificial intelligence, scientific computing, and many other fields.
+
+A list comprehension in Python provides a concise way to create lists. Common applications are to make new lists where each element is the result of some operations applied to each member of another sequence.
+
+Decorators in Python are a very powerful and useful tool that allows programmers to modify the behavior of a function or class. Decorators allow us to wrap another function in order to extend the behavior of the wrapped function, without permanently modifying it.
+
+Python's standard library is very extensive, offering a wide range of facilities. The library contains built-in modules written in C that provide access to system functionality such as file I/O that would otherwise be inaccessible to Python programmers.
+
+Virtual environments in Python are used to create isolated Python environments. They allow you to install packages for a specific project without affecting other projects or the system Python installation.
+
+Type hints were introduced in Python 3.5. They provide a way to explicitly declare the expected type of variables, function parameters, and return values. While Python remains dynamically typed, type hints help with code documentation and enable static analysis tools.
+
+Python's asyncio module provides infrastructure for writing single-threaded concurrent code using coroutines, multiplexing I/O access over sockets and other resources. It is particularly useful for I/O-bound and high-level structured network code.
+
+The Python Package Index (PyPI) is a repository of software for the Python programming language. PyPI helps you find and install software developed and shared by the Python community. You can install packages from PyPI using pip, the package installer for Python.

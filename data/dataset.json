@@ -1,0 +1,72 @@
+[
+  {
+    "instruction": "Summarize the following text about Python.",
+    "input": "Python is a high-level, general-purpose programming language. Its design philosophy emphasizes code readability with the use of significant indentation. Python is dynamically typed and garbage-collected.",
+    "output": "This text discusses: Python is a high-level, general-purpose programming language. Its design philosophy emphasizes code..."
+  },
+  {
+    "instruction": "What is the main topic discussed in this passage?",
+    "input": "Python is dynamically typed and garbage-collected. It supports multiple programming paradigms, including structured, object-oriented and functional programming.",
+    "output": "The main topic is about Python is dynamically typed and garbage-collected. It supports multiple programming."
+  },
+  {
+    "instruction": "Explain the following Python concept in simple terms.",
+    "input": "tured, object-oriented and functional programming.\n\nPython was conceived in the late 1980s by Guido van Rossum at Centrum Wiskunde & Informatica (CWI) in the Netherlands as a successor to the ABC programming language, which was inspired by SETL, capable of exception handling and interfacing with the",
+    "output": "tured, object-oriented and functional programming.\n\nPython was conceived in the late 1980s by Guido van Rossum at Centrum Wiskunde & Informatica (CWI) in the Netherlands as a successor to the ABC programming language, which was inspired by SETL, capable of exception handling and interfacing with the"
+  },
+  {
+    "instruction": "Rewrite this technical text in a concise way.",
+    "input": "ble of exception handling and interfacing with the Amoeba operating system. Its implementation began in December 1989. Van Rossum shouldered sole responsibility for the project, as the lead developer, until 12 July 2018, when he announced his permanent vacation from the role of Python's chief archit",
+    "output": "ble of exception handling and interfacing with the Amoeba operating system. Its implementation began in December 1989. Van Rossum shouldered sole responsibility for the project, as the lead developer, until..."
+  },
+  {
+    "instruction": "Summarize the following text about Python.",
+    "input": "nt vacation from the role of Python's chief architect.\n\nPython consistently ranks as one of the most popular programming languages. It is used in web development, data science, artificial intelligence, scientific computing, and many other fields.",
+    "output": "This text discusses: nt vacation from the role of Python's chief architect.\n\nPython consistently ranks as one of the most..."
+  },
+  {
+    "instruction": "What is the main topic discussed in this passage?",
+    "input": "ence, scientific computing, and many other fields.\n\nA list comprehension in Python provides a concise way to create lists. Common applications are to make new lists where each element is the result of some operations applied to each member of another sequence.",
+    "output": "The main topic is about ence, scientific computing, and many other fields. A list comprehension."
+  },
+  {
+    "instruction": "Explain the following Python concept in simple terms.",
+    "input": "ations applied to each member of another sequence.\n\nDecorators in Python are a very powerful and useful tool that allows programmers to modify the behavior of a function or class.",
+    "output": "ations applied to each member of another sequence.\n\nDecorators in Python are a very powerful and useful tool that allows programmers to modify the behavior of a function or class."
+  },
+  {
+    "instruction": "Rewrite this technical text in a concise way.",
+    "input": "ers to modify the behavior of a function or class. Decorators allow us to wrap another function in order to extend the behavior of the wrapped function, without permanently modifying it.\n\nPython's standard library is very extensive, offering a wide range of facilities.",
+    "output": "ers to modify the behavior of a function or class. Decorators allow us to wrap another function in order to extend the behavior of the wrapped function, without permanently modifying..."
+  },
+  {
+    "instruction": "Summarize the following text about Python.",
+    "input": "ry extensive, offering a wide range of facilities. The library contains built-in modules written in C that provide access to system functionality such as file I/O that would otherwise be inaccessible to Python programmers.",
+    "output": "This text discusses: ry extensive, offering a wide range of facilities. The library contains built-in modules written in..."
+  },
+  {
+    "instruction": "What is the main topic discussed in this passage?",
+    "input": "d otherwise be inaccessible to Python programmers.\n\nVirtual environments in Python are used to create isolated Python environments. They allow you to install packages for a specific project without affecting other projects or the system Python installation.\n\nType hints were introduced in Python 3.5.",
+    "output": "The main topic is about d otherwise be inaccessible to Python programmers. Virtual environments in."
+  },
+  {
+    "instruction": "Explain the following Python concept in simple terms.",
+    "input": "lation.\n\nType hints were introduced in Python 3.5. They provide a way to explicitly declare the expected type of variables, function parameters, and return values. While Python remains dynamically typed, type hints help with code documentation and enable static analysis tools.",
+    "output": "lation.\n\nType hints were introduced in Python 3.5. They provide a way to explicitly declare the expected type of variables, function parameters, and return values. While Python remains dynamically typed, type hints help with code documentation and enable static analysis tools."
+  },
+  {
+    "instruction": "Rewrite this technical text in a concise way.",
+    "input": "de documentation and enable static analysis tools.\n\nPython's asyncio module provides infrastructure for writing single-threaded concurrent code using coroutines, multiplexing I/O access over sockets and other resources. It is particularly useful for I/O-bound and high-level structured network code.",
+    "output": "de documentation and enable static analysis tools. Python's asyncio module provides infrastructure for writing single-threaded concurrent code using coroutines, multiplexing I/O access over sockets and other resources. It is particularly..."
+  },
+  {
+    "instruction": "Summarize the following text about Python.",
+    "input": "I/O-bound and high-level structured network code.\n\nThe Python Package Index (PyPI) is a repository of software for the Python programming language. PyPI helps you find and install software developed and shared by the Python community.",
+    "output": "This text discusses: I/O-bound and high-level structured network code.\n\nThe Python Package Index (PyPI) is a repository o..."
+  },
+  {
+    "instruction": "What is the main topic discussed in this passage?",
+    "input": "ware developed and shared by the Python community. You can install packages from PyPI using pip, the package installer for Python.",
+    "output": "The main topic is about ware developed and shared by the Python community. You can."
+  }
+]
